@@ -37,8 +37,10 @@ offline, and free of clutter.
 
 **Photo editor**
 - Crop and rotate
-- Brush, text, emoji and stickers
+- Brush with built-in eraser, text, emoji and stickers
 - Filters
+- Pinch or double-tap to zoom, drag with one finger to move around
+- Edits are saved as a new file next to the original photo
 
 **Video player**
 - Smooth playback powered by Media3 / ExoPlayer
