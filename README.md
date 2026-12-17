@@ -36,7 +36,7 @@ offline, and free of clutter.
 - Jump straight into the editor from the viewer
 
 **Photo editor**
-- Crop and rotate
+- Crop, and rotate left, right or upside down
 - Brush with built-in eraser, text, emoji and stickers
 - Filters
 - Pinch or double-tap to zoom, drag with one finger to move around
